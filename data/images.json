@@ -1326,11 +1326,6 @@
           "type": "quark",
           "url": "https://pan.quark.cn/s/1766b5b2e1cf",
           "password": ""
-        },
-        {
-          "type": "terabox",
-          "url": "https://1024terabox.com/s/10quaxdRn2mGpAy3SVM9x8w",
-          "password": ""
         }
       ]
     },
@@ -1387,11 +1382,6 @@
         {
           "type": "quark",
           "url": "https://pan.quark.cn/s/cb7633a941c8",
-          "password": ""
-        },
-        {
-          "type": "terabox",
-          "url": "https://1024terabox.com/s/1GX_o6_9t3-zT9V2syXxzgw",
           "password": ""
         }
       ]
@@ -1638,11 +1628,6 @@
           "password": ""
         },
         {
-          "type": "terabox",
-          "url": "https://1024terabox.com/s/1km1uTdtxLP-orZUVBxOCog",
-          "password": ""
-        },
-        {
           "type": "xunlei",
           "url": "https://pan.xunlei.com/s/VP3fbz-HZ-6OZev9_yCauc-jA1?pwd=jdsx#",
           "password": ""
@@ -1672,11 +1657,6 @@
           "type": "quark",
           "url": "https://pan.quark.cn/s/d1e53ba2cdb4",
           "password": ""
-        },
-        {
-          "type": "uc",
-          "url": "https://drive.uc.cn/s/04727e47e0274",
-          "password": ""
         }
       ]
     },
@@ -1702,16 +1682,6 @@
         {
           "type": "quark",
           "url": "https://pan.quark.cn/s/81a93d1f1fdb",
-          "password": ""
-        },
-        {
-          "type": "terabox",
-          "url": "https://1024terabox.com/s/1gJFRCQpvuBg1LqFk2t7JAQ",
-          "password": ""
-        },
-        {
-          "type": "uc",
-          "url": "https://drive.uc.cn/s/afa88032afdc4",
           "password": ""
         },
         {
@@ -1744,11 +1714,6 @@
           "type": "quark",
           "url": "https://pan.quark.cn/s/3c1d4f9c9f25",
           "password": ""
-        },
-        {
-          "type": "uc",
-          "url": "https://drive.uc.cn/s/151a728dec5e4",
-          "password": ""
         }
       ]
     },
@@ -1774,11 +1739,6 @@
         {
           "type": "quark",
           "url": "https://pan.quark.cn/s/1c484003d70f",
-          "password": ""
-        },
-        {
-          "type": "terabox",
-          "url": "https://1024terabox.com/s/1wIn1K0wtf7C0H1sY7nX1yw",
           "password": ""
         },
         {
@@ -1839,11 +1799,6 @@
           "password": ""
         },
         {
-          "type": "terabox",
-          "url": "https://1024terabox.com/s/1vSb14fTtu83Nc-zUMLeUKg",
-          "password": ""
-        },
-        {
           "type": "xunlei",
           "url": "https://pan.xunlei.com/s/VP3fcWg3uRyy_NeVzHEKc7gEA1?pwd=sry6#",
           "password": ""
@@ -1898,11 +1853,6 @@
         {
           "type": "quark",
           "url": "https://pan.quark.cn/s/ddecfcdf12d8",
-          "password": ""
-        },
-        {
-          "type": "terabox",
-          "url": "https://1024terabox.com/s/1Qe-9V_O9grMsi18Fmqs54g",
           "password": ""
         },
         {
@@ -2741,11 +2691,6 @@
         {
           "type": "quark",
           "url": "https://pan.quark.cn/s/16b82c602e7b",
-          "password": ""
-        },
-        {
-          "type": "uc",
-          "url": "https://drive.uc.cn/s/81cd91de92ef4",
           "password": ""
         }
       ]
