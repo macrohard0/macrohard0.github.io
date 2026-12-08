@@ -501,18 +501,18 @@
       ],
       "params": {
         "文件名": "zh-cn_windows_11_consumer_editions_version_24h2_updated_oct_2026_x64_dvd_6923f0c5.iso",
-        "产品系列": "操作系统",
-        "内部版本": "26100.9711",
         "SHA-256": "86c74fecc9fca80572ec0e0f935a8b931e71f54ce35a7b6af7b96268a387621c",
         "SHA-1": "1fed8e0a6cfb37f56b7aa053e2699e7835002582",
         "MD5": "f0c1efe5ae53abb0eb1e0ac3cdd7bfdb",
-        "CRC-32": "7f5c665c",
-        "SHA-512": "f815f203d3259b0613fdab55fce9c0512de670041dfc2fc117b56a9f05f430c91a6e976368e03f858f7407a2b33a3ab9ab4900320515f6168da6b174103d0532",
-        "SHA3-256": "67758adda0326b78c7a27d683d025904a281d5c0abe457c67d56e5827045c3cf",
-        "SHA3-512": "586c0849585ccc5f467f97a607daa62811bdf60c5ec5a45cace48903df62e8c7deac05ccdb20e371861db245e287d582a1171d4ba36c24140f17fd795f7b2e80",
         "文件大小": "8.594 GB (9227223040 bytes)"
       },
-      "links": []
+      "links": [
+        {
+          "type": "quark",
+          "url": "https://pan.quark.cn/s/cd64490f1bc9",
+          "password": ""
+        }
+      ]
     },
     {
       "id": "win11-24h2-business-2026-10",
@@ -531,77 +531,15 @@
       ],
       "params": {
         "文件名": "zh-cn_windows_11_business_editions_version_24h2_updated_oct_2026_x64_dvd_c61af262.iso",
-        "备用文件名": "SW_DVD9_Win_Pro_11_24H2.25_64BIT_ChnSimp_Pro_Ent_EDU_N_MLF_X24-41728.ISO",
-        "产品系列": "操作系统",
-        "内部版本": "26100.9711",
         "SHA-256": "7a32af7ffddcc743f9d4235f9826a60c8e639e2e3df3ec23681279e4e295e388",
         "SHA-1": "ea320f09c5a888cf5f7db5ff35a7ab7e9cf8d7b1",
         "MD5": "659d2b5bd855c5d5d676d5825f5ffdac",
-        "CRC-32": "829c4431",
-        "SHA-512": "80762542f6922ac9005d52bfdc1c439ab31f30aa5c1870459f45090ed8e773dada27eb6a6f5e2e59e48b1a3d7dbcc50b9e2d648fff8e198a4098cd4ea12069c2",
-        "SHA3-256": "9f38d14800cb48cf27a42611366c8294032dea89325ae9c66757e288ae1abbee",
-        "SHA3-512": "5f6d8ac0094d5d22796b4f237dd59fa16d30e0abc51ec3833d33ae9220d1c214ca2f898f5e011b6d8c126a946f9b39d64a8cb52ca400b686704559c60700d2c9",
         "文件大小": "8.492 GB (9117882368 bytes)"
       },
-      "links": []
-    },
-    {
-      "id": "win11-ms4a1uhd",
-      "category": "win11",
-      "version": "24h2",
-      "title": "Windows 11 消费者版本 24H2（2026年8月更新）x64",
-      "arch": "64位",
-      "lang": "中文简体",
-      "date": "",
-      "editions": [
-        "专业版",
-        "家庭版",
-        "家庭单语言版",
-        "教育版",
-        "专业教育版",
-        "专业工作站版"
-      ],
-      "params": {
-        "文件名": "zh-cn_windows_11_consumer_editions_version_24h2_updated_aug_2026_x64_dvd_c7a47ad8.iso",
-        "SHA-256": "245296453afde81300f33842b9973dbc0e220f86118d7b07533d43d1f6b25011",
-        "SHA-1": "77f9ad79da761acaa2876112e63b61000e8b573a",
-        "MD5": "75ef140558087766929970f3b1d3fb8e",
-        "文件大小": "8.291 GB"
-      },
       "links": [
         {
           "type": "quark",
-          "url": "https://pan.quark.cn/s/9688d0c4ef3e",
-          "password": ""
-        }
-      ]
-    },
-    {
-      "id": "win11-ms4a3m2a",
-      "category": "win11",
-      "version": "24h2",
-      "title": "Windows 11 商业版 24H2（2026年8月更新）x64",
-      "arch": "64位",
-      "lang": "中文简体",
-      "date": "",
-      "editions": [
-        "专业版",
-        "企业版",
-        "教育版",
-        "专业教育版",
-        "专业工作站版"
-      ],
-      "params": {
-        "文件名": "zh-cn_windows_11_business_editions_version_24h2_updated_aug_2026_x64_dvd_6befc433.iso",
-        "SHA-256": "a6f03f708abff5a617cd2a1b20a1d1d6bdebc9f71e5cc845308373a6f36bf2b1",
-        "SHA-1": "4192328512a6632d8d9a2739d7840c185705a644",
-        "MD5": "df7e6308bc9b11c465f2c734d6b4f24b",
-        "文件大小": "8.209 GB"
-      },
-      "links": [
-        {
-          "type": "quark",
-          "url": "https://pan.quark.cn/s/e8b805aade5f",
+          "url": "https://pan.quark.cn/s/278b41dca3e6",
           "password": ""
         }
       ]
@@ -807,6 +745,11 @@
         {
           "type": "xunlei",
           "url": "https://pan.xunlei.com/s/VP3fZjwfxELhm4qza9qVYcd9A1?pwd=aidz#",
+          "password": ""
+        },
+        {
+          "type": "quark",
+          "url": "https://pan.quark.cn/s/12acb781b2e7",
           "password": ""
         }
       ]
