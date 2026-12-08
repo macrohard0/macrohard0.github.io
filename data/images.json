@@ -331,18 +331,18 @@
       ],
       "params": {
         "文件名": "zh-cn_windows_11_consumer_editions_version_26h2_updated_nov_2026_x64_dvd_699230be.iso",
-        "产品系列": "操作系统",
-        "内部版本": "26300.9974",
         "SHA-256": "325e7663b8e546d954413cffe3804b34b1cb519617757569202b18376d2ff04e",
         "SHA-1": "81a9904d31e8ee945e08957dd7b03e63587a3724",
         "MD5": "2ac2a91b40dcd5ae70c56b1217db6e78",
-        "CRC-32": "6a194476",
-        "SHA-512": "df8720627a5b9a9bd487a418b297d1d5398fd9ececbe962478be35f8671c495c826c33e0a95303b5b6ae681db7ef65999abd502b8a7dc63887b10afa33c8be51",
-        "SHA3-256": "165ac95a2f1b0fc44214b17094a6c0e3d447ba407d66b52d7435fc6b17dd6993",
-        "SHA3-512": "dadff5055565d289fcc790fcc6ac4d15ab3f701fcd216489a6d7528331d1df25a6d804522486bb7609a51fa840a6979023c9063fec36d055c2d7541734a372b6",
         "文件大小": "8.731 GB (9375301632 bytes)"
       },
-      "links": []
+      "links": [
+        {
+          "type": "quark",
+          "url": "https://pan.quark.cn/s/7f2b7c611455",
+          "password": ""
+        }
+      ]
     },
     {
       "id": "win11-26h2-business-2026-11",
@@ -361,77 +361,15 @@
       ],
       "params": {
         "文件名": "zh-cn_windows_11_business_editions_version_26h2_updated_nov_2026_x64_dvd_946c126d.iso",
-        "备用文件名": "SW_SE_Win_Pro_11_26H2.1_64BIT_ChnSimp_Pro_Ent_EDU_N_MLF_X24-43067.ISO",
-        "产品系列": "操作系统",
-        "内部版本": "26300.9974",
         "SHA-256": "e1e41cc17823f41b251be5e0bb20e3bc787389fd7947ffe736e62f7ee76cbaf4",
         "SHA-1": "b21c871f1e14715be9dd7ec24e4ec4a9d4820922",
         "MD5": "f3fe6e2a9318a678109b0181cb4b7632",
-        "CRC-32": "c1993e8f",
-        "SHA-512": "8282ad40f96b0f20fd380e47a71f8015c222789c17f172dbc40be426728ecdfaad77f26fd63aac5d0447c932073f4ff299818155064864ed455f7837a78a67d2",
-        "SHA3-256": "0ab69b38b9d95e9d77e79531d46195d660c6caff7fea03dee05388997273725d",
-        "SHA3-512": "a9bb089dbb9adacb2ba3188b0946ac411ba5639625dce114547b6760eeb1028cfb4978063b7c1ae5bb68303d43a7870c15b4150fc4b0618903fb8acf266d0ee5",
         "文件大小": "8.628 GB (9264506880 bytes)"
       },
-      "links": []
-    },
-    {
-      "id": "win11-mv4qvejf-copy",
-      "category": "win11",
-      "version": "26h2",
-      "title": "Windows 11 消费者版本 26H2 x64",
-      "arch": "64位",
-      "lang": "中文简体",
-      "date": "2026-09-29",
-      "editions": [
-        "专业版",
-        "家庭版",
-        "家庭单语言版",
-        "教育版",
-        "专业教育版",
-        "专业工作站版"
-      ],
-      "params": {
-        "文件名": "zh-cn_windows_11_consumer_editions_version_26h2_x64_dvd_3622091b.iso",
-        "SHA-256": "b795b52d598bf8fdea5975844731f4a50c5713876cefc513884354272b023af0",
-        "SHA-1": "4f00b3f99fbced02e0395fbe768c571d6f89217d",
-        "MD5": "c845264d68eab15f9d1b9c4a02709365",
-        "文件大小": "8.487 GB"
-      },
       "links": [
         {
           "type": "quark",
-          "url": "https://pan.quark.cn/s/52299eaf0d68",
-          "password": ""
-        }
-      ]
-    },
-    {
-      "id": "win11-mv4qvgsr-copy",
-      "category": "win11",
-      "version": "26h2",
-      "title": "Windows 11 商业版 26H2 x64",
-      "arch": "64位",
-      "lang": "中文简体",
-      "date": "2026-09-29",
-      "editions": [
-        "专业版",
-        "企业版",
-        "教育版",
-        "专业教育版",
-        "专业工作站版"
-      ],
-      "params": {
-        "文件名": "zh-cn_windows_11_business_editions_version_26h2_x64_dvd_74d48a06.iso",
-        "SHA-256": "63fc3d2497f891d64946cb1e9a50c87fe24c605984712391c3441e2f78bc0eb5",
-        "SHA-1": "859cf3992dbe7321ee15de3ee0202bdf56bfb275",
-        "MD5": "642d771ae732fdd371ca3826790bce5a",
-        "文件大小": "8.381 GB"
-      },
-      "links": [
-        {
-          "type": "quark",
-          "url": "https://pan.quark.cn/s/aae54a6ee555",
+          "url": "https://pan.quark.cn/s/04f4e7a73f75",
           "password": ""
         }
       ]
@@ -569,18 +507,18 @@
       "editions": [],
       "params": {
         "文件名": "zh-cn_windows_11_consumer_editions_version_25h2_updated_nov_2026_x64_dvd_9d53fb92.iso",
-        "产品系列": "操作系统",
-        "内部版本": "26200.9974",
         "SHA-256": "d43114b02d28d608fb176d09bb487683ad95454faaac07c49c2ac8ed05e64802",
         "SHA-1": "c478e9533b216df447c2323623794a71ac224e00",
         "MD5": "1f9f0e641cc6ce0100ca565ac6c88fd4",
-        "CRC-32": "7df91015",
-        "SHA-512": "c16d0ebc604dd236bb5d62bf8025a2465aa4e8d80aff823b38f3b4c3c9450c413026640e47fde54737b30a2d924e745e07cead92d054256601084f5bf198f289",
-        "SHA3-256": "cacc438a91f041a0f2d99d399c51134b56884311bc5b46af5c57fd3de82661a5",
-        "SHA3-512": "7967f368d513400c45ecfebe11660c2288f6482ab4e55a88504be8ead878c021527fa56157eb60759b7be63abfa3a27a40b6f988628e78458a059bd6b4e5f290",
         "文件大小": "8.721 GB (9364490240 bytes)"
       },
-      "links": []
+      "links": [
+        {
+          "type": "quark",
+          "url": "https://pan.quark.cn/s/744475bedafd",
+          "password": ""
+        }
+      ]
     },
     {
       "id": "win11-25h2-business-2026-11",
@@ -593,64 +531,15 @@
       "editions": [],
       "params": {
         "文件名": "zh-cn_windows_11_business_editions_version_25h2_updated_nov_2026_x64_dvd_991eb1fe.iso",
-        "备用文件名": "SW_DVD9_Win_Pro_11_25H2.15_64BIT_ChnSimp_Pro_Ent_EDU_N_MLF_X24-42661.ISO",
-        "产品系列": "操作系统",
-        "内部版本": "26200.9974",
         "SHA-256": "9d3b127d0cfadf5350aa3b6d42ec5cf59a9f2d40e21712a2401d75744ee6e55d",
         "SHA-1": "14aa3a893471bd23b8e7346ffb809aa90c1ffc51",
         "MD5": "ec5fca6276f049c58987b446c9b311fb",
-        "CRC-32": "2bc581be",
-        "SHA-512": "f57ddd60ec080079610777ba7e776be7baf4a44f7d9496303ad4fea502f0fd028a88b53372cae06b0f84d5532b6d06aac6b1c7098fc2f1897f576c34eb90db41",
-        "SHA3-256": "a04b6a90269dcdf2b2968326832ebd745cbea8cfa0d4076ba27c35adcaf7ccc2",
-        "SHA3-512": "0290db59fe63df7e4038b300545cbb09de936765d4948cbce577c35ed3f47ef1edb5fade3a591870ef03c832458a6c5ffc5452c75ff597bf79d5b6356b424545",
         "文件大小": "8.63 GB (9266853888 bytes)"
       },
-      "links": []
-    },
-    {
-      "id": "win11-ms39t1bk",
-      "category": "win11",
-      "version": "25h2",
-      "title": "Windows 11 消费者版本 25H2（2026年9月更新）x64",
-      "arch": "64位",
-      "lang": "中文简体",
-      "date": "",
-      "editions": [],
-      "params": {
-        "文件名": "zh-cn_windows_11_consumer_editions_version_25h2_updated_sep_2026_x64_dvd_c1130182.iso",
-        "SHA-256": "40b1b73e27d6f62636cec1e7bafc458eac76eb02280afc029bfc8d13cb8ad1f9",
-        "SHA-1": "38b8e2e3eb5e18fb58b9495a3a0ab1531985e8a7",
-        "MD5": "8c4a2cb24016c09502a8055720996248",
-        "文件大小": "8.498 GB"
-      },
       "links": [
         {
           "type": "quark",
-          "url": "https://pan.quark.cn/s/d2ca65041c5a",
-          "password": ""
-        }
-      ]
-    },
-    {
-      "id": "win11-ms39v8pa",
-      "category": "win11",
-      "version": "25h2",
-      "title": "Windows 11 商业版 25H2（2026年9月更新）x64",
-      "arch": "64位",
-      "lang": "中文简体",
-      "date": "",
-      "editions": [],
-      "params": {
-        "文件名": "zh-cn_windows_11_business_editions_version_25h2_updated_sep_2026_x64_dvd_e10f7b29.iso",
-        "SHA-256": "ff80d22b090d6e63f04d7fc30aa1a0011fcd0761de5dae04aa1162475d8abaac",
-        "SHA-1": "bf8bca4f563a7f65f9711c1a748e35e43db69404",
-        "MD5": "4eb5d1ba9d1dc40d5a3c7cd02db964cc",
-        "文件大小": "8.399 GB"
-      },
-      "links": [
-        {
-          "type": "quark",
-          "url": "https://pan.quark.cn/s/c35167ca844e",
+          "url": "https://pan.quark.cn/s/979ec9ffca68",
           "password": ""
         }
       ]
