@@ -3,25 +3,6 @@
     {
       "code": "zh-cn",
       "dir": ""
-    },
-    {
-      "code": "en-us",
-      "dir": "en-us",
-      "site": {
-        "subtitle": "Clean Windows Original ISO Images · Cloud Drive Download",
-        "footer": "This site only provides cloud drive share links to original images, for learning purposes only, not for commercial use.",
-        "notice": "All images are original from Microsoft (MSDN/VLSC) and unmodified. Please verify the SHA-256 checksum after downloading."
-      }
-    },
-    {
-      "code": "ko-kr",
-      "dir": "ko-kr",
-      "hreflang": "en",
-      "site": {
-        "subtitle": "Clean Windows Original ISO Images · Cloud Drive Download",
-        "footer": "This site only provides cloud drive share links to original images, for learning purposes only, not for commercial use.",
-        "notice": "All images are original from Microsoft (MSDN/VLSC) and unmodified. Please verify the SHA-256 checksum after downloading."
-      }
     }
   ]
 }
