@@ -65,10 +65,9 @@ SITES = [
 DEFAULT_LANG = 'zh-cn'
 DISABLED_PAN_TYPES = {'uc'}  # 暂停合作的网盘来源，生成 HTML 时统一忽略
 QR_MODAL_PAN_TYPES = set()  # 启用二维码弹窗的网盘类型
-BWH_AFF_URL = 'https://bwh81.net/aff.php?aff=79095'
 BAIDU_CLOUD_AFF_URL = 'https://cloud.baidu.com/campaign/ambassador-product/index.html?ambassadorId=e76f2decb59145789efcd45b90551cd9#knowledge-bcc'
 BING_REWARDS_AFF_URL = 'https://rewards.bing.com/welcome?rh=8-O56pQMBuA&ref=rafsrchae'
-ENABLE_VPS_AD = False  # 全站广告开关；False=不渲染首页/分类页广告卡片
+ENABLE_BING_REWARDS_AD = True  # 控制首页、分类页和版本页的推广卡片
 
 # 与 assets/js/config.js 的 PAN_TYPES 保持一致（改这里也要改那边）
 PAN = {
@@ -162,10 +161,6 @@ STRINGS = {
         qr_baidu_hint='请使用百度网盘 App 扫描二维码，先将资源转存到你的网盘后，再用电脑端百度网盘客户端下载。',
         mirror_lang_label='镜像语言',
         mirror_lang_hint='切换不同语言的 Windows 镜像页面',
-        site_search_title='站内搜索',
-        site_search_desc='通过 Google 快速检索本站已收录的镜像页面，适合搜索文件名、SHA-256、SHA-1 或 MD5。',
-        site_search_placeholder='输入文件名或哈希值',
-        site_search_button='Google 搜索',
         info_sections=[
             ('关于本站', [
                 '{brand} 收集并整理微软官方发布的 Windows 与 Office 原版 ISO 镜像，按系统版本、语言、位数分类展示，每个镜像均标注文件名及 SHA-256、SHA-1、MD5 校验值，方便下载后自行核对完整性。',
@@ -204,12 +199,12 @@ STRINGS = {
         title_plain_tmpl='%s Original ISO Download - %s',
         desc_tmpl='Download the original %s %s ISO image via cloud drive (Quark/baidu/TeraBox, etc.), covering %sversions, with filename and SHA-256 checksum. Unmodified official Microsoft image.',
         vps_ad_badge='Ad',
-        vps_ad_title='BandwagonHost VPS',
-        vps_ad_desc='Good for websites, blogs, and Linux practice.',
-        vps_ad_points=['Website hosting', 'Linux practice', 'Personal blog'],
-        vps_ad_url=BWH_AFF_URL,
-        vps_ad_cta='BandwagonHost',
-        vps_ad_note='Official BandwagonHost page.',
+        vps_ad_title='Microsoft Rewards: Earn points with Bing',
+        vps_ad_desc='Join Microsoft Rewards to earn points by searching with Bing and completing activities. Redeem your points for rewards.',
+        vps_ad_points=['Bing searches', 'Daily activities', 'Gift cards'],
+        vps_ad_url=BING_REWARDS_AFF_URL,
+        vps_ad_cta='Join Microsoft Rewards',
+        vps_ad_note='Visit Microsoft Rewards',
         qr_close='Close',
         qr_title='Scan to open the cloud drive link',
         qr_hint='Scan this QR code with your phone and open it in the matching cloud drive app or browser. Follow the provider page for the next download steps.',
@@ -219,10 +214,6 @@ STRINGS = {
         qr_baidu_hint='Scan this QR code with the Baidu Netdisk app, save the file to your cloud drive first, then continue downloading with the Baidu Netdisk desktop client.',
         mirror_lang_label='Mirror Language',
         mirror_lang_hint='Switch to Windows ISO pages in another language',
-        site_search_title='Site Search',
-        site_search_desc='Use Google to search indexed pages on this site by filename, SHA-256, SHA-1, or MD5.',
-        site_search_placeholder='Enter filename or hash',
-        site_search_button='Search Google',
         info_sections=[
             ('About This Site', [
                 '{brand} curates official Microsoft Windows and Office ISO images, organized by version, language, and architecture. Every image is listed with its filename and SHA-256 / SHA-1 / MD5 checksum so you can verify integrity after downloading.',
@@ -257,12 +248,12 @@ STRINGS = {
         title_plain_tmpl='%s Original ISO Download - %s',
         desc_tmpl='Download the original %s %s ISO image via cloud drive (Quark/baidu/TeraBox, etc.), covering %sversions, with filename and SHA-256 checksum. Unmodified official Microsoft image.',
         vps_ad_badge='Ad',
-        vps_ad_title='BandwagonHost VPS',
-        vps_ad_desc='Good for websites, blogs, and Linux practice.',
-        vps_ad_points=['Website hosting', 'Linux practice', 'Personal blog'],
-        vps_ad_url=BWH_AFF_URL,
-        vps_ad_cta='BandwagonHost',
-        vps_ad_note='Official BandwagonHost page.',
+        vps_ad_title='Microsoft Rewards: Earn points with Bing',
+        vps_ad_desc='Join Microsoft Rewards to earn points by searching with Bing and completing activities. Redeem your points for rewards.',
+        vps_ad_points=['Bing searches', 'Daily activities', 'Gift cards'],
+        vps_ad_url=BING_REWARDS_AFF_URL,
+        vps_ad_cta='Join Microsoft Rewards',
+        vps_ad_note='Visit Microsoft Rewards',
         qr_close='Close',
         qr_title='Scan to open the cloud drive link',
         qr_hint='Scan this QR code with your phone and open it in the matching cloud drive app or browser. Follow the provider page for the next download steps.',
@@ -272,10 +263,6 @@ STRINGS = {
         qr_baidu_hint='Scan this QR code with the Baidu Netdisk app, save the file to your cloud drive first, then continue downloading with the Baidu Netdisk desktop client.',
         mirror_lang_label='Mirror Language',
         mirror_lang_hint='Switch to Windows ISO pages in another language',
-        site_search_title='Site Search',
-        site_search_desc='Use Google to search indexed pages on this site by filename, SHA-256, SHA-1, or MD5.',
-        site_search_placeholder='Enter filename or hash',
-        site_search_button='Search Google',
         info_sections=[
             ('About This Site', [
                 '{brand} curates official Microsoft Windows and Office ISO images, organized by version, language, and architecture. Every image is listed with its filename and SHA-256 / SHA-1 / MD5 checksum so you can verify integrity after downloading.',
@@ -434,7 +421,7 @@ def render_info_sections(t, brand_plain):
 
 
 def render_vps_ad(t, compact=False):
-    if not ENABLE_VPS_AD:
+    if not ENABLE_BING_REWARDS_AD:
         return ''
     points = ''.join('<span>%s</span>' % e(pp) for pp in t.get('vps_ad_points', []))
     cls = 'promo-card promo-card-compact' if compact else 'promo-card'
@@ -462,30 +449,6 @@ def render_vps_ad(t, compact=False):
         e(t['vps_ad_url']),
         e(t['vps_ad_cta']),
         e(t['vps_ad_note']),
-    )
-
-
-def render_site_search(t, base_url):
-    site_host = urlsplit(base_url).netloc or base_url.replace('https://', '').replace('http://', '').strip('/')
-    return (
-        '<section class="site-search">'
-        '<div class="site-search-head">'
-        '<h2>%s</h2>'
-        '<p>%s</p>'
-        '</div>'
-        '<form class="site-search-form" action="https://www.google.com/search" method="get" target="_blank" rel="noopener">'
-        '<input type="hidden" name="sitesearch" value="%s">'
-        '<input class="site-search-input" type="search" name="q" placeholder="%s" aria-label="%s" required>'
-        '<button class="site-search-btn" type="submit">%s</button>'
-        '</form>'
-        '</section>'
-    ) % (
-        e(t['site_search_title']),
-        e(t['site_search_desc']),
-        e(site_host),
-        e(t['site_search_placeholder']),
-        e(t['site_search_placeholder']),
-        e(t['site_search_button']),
     )
 
 
@@ -937,7 +900,6 @@ def build_site(base_url, out_dir, hm, data, config, site_overrides=None, redirec
             '<a href="%s.html">%s</a>' % (e(cat_slug(c)), e(c['name'])) for c in cats) + '</div>'
         home_body = (
             notice_block() +
-            render_site_search(t, base_url) +
             render_info_sections(t, brand_plain) +
             render_vps_ad(t) +
             '<h2 style="font-size:15px;margin:22px 0 12px;color:#374151;">%s</h2>' % e(t['os_categories']) + cat_links +
