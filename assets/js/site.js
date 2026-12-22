@@ -1,7 +1,7 @@
 /* ============================================================
    静态站点的渐进增强脚本（内容已在 HTML 中，JS 仅增强交互）
    - 复制按钮（data-copy）
-   - 打开网盘（data-open）—— 仅在页面配置启用时，对指定网盘改为弹窗二维码；其余网盘正常新开标签页
+   - 网盘地址默认使用原生链接，仅在页面配置启用时弹出二维码
    - 参数表展开/收起（.box .toggle），移动端默认只展开第一个 box
    - 移动端侧栏汉堡菜单
    ============================================================ */
@@ -127,13 +127,14 @@
   document.addEventListener('click', function (ev) {
     var t = ev.target;
     if (t.matches('[data-copy]')) { copyText(t.getAttribute('data-copy')); return; }
-    if (t.matches('[data-open]')) {
-      var url = t.getAttribute('data-open');
+    if (t.matches('a.dl-link, [data-open]')) {
       var pan = t.getAttribute('data-pan');
+      var url = t.getAttribute('href') || t.getAttribute('data-open');
       if (shouldOpenQrModal(pan)) {
         ev.preventDefault();
         openQrModal(url, pan);
-      } else {
+      } else if (t.hasAttribute('data-open')) {
+        // 兼容仍在缓存中的旧版打开按钮。
         window.open(url, '_blank', 'noopener');
       }
       return;

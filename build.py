@@ -136,7 +136,7 @@ STRINGS = {
     'zh-cn': dict(
         code='zh-cn', html_lang='zh-CN',
         home='首页', toggle='[ 展开/收起 ]',
-        open_link='打开', extract_code='提取码', copy='复制',
+        copy_link='复制链接', extract_code='提取码', copy='复制',
         no_link='暂未提供下载链接，即将更新',
         no_image_title='暂无镜像', no_image_sub='该版本还没有发布镜像',
         os_categories='系统分类', latest_images='最新镜像',
@@ -186,7 +186,7 @@ STRINGS = {
     'en-us': dict(
         code='en-us', html_lang='en-US',
         home='Home', toggle='[ Expand/Collapse ]',
-        open_link='Open', extract_code='Password', copy='Copy',
+        copy_link='Copy link', extract_code='Password', copy='Copy',
         no_link='No download link yet, check back soon',
         no_image_title='No images yet', no_image_sub='No images have been published for this version yet',
         os_categories='OS Categories', latest_images='Latest Images',
@@ -235,7 +235,7 @@ STRINGS = {
     'ko-kr': dict(
         code='ko-kr', html_lang='en',
         home='Home', toggle='[ Expand/Collapse ]',
-        open_link='Open', extract_code='Password', copy='Copy',
+        copy_link='Copy link', extract_code='Password', copy='Copy',
         no_link='No download link yet, check back soon',
         no_image_title='No images yet', no_image_sub='No images have been published for this version yet',
         os_categories='OS Categories', latest_images='Latest Images',
@@ -315,49 +315,45 @@ def render_tags(im):
     return out
 
 
-def render_params(im, t):
+def render_params(im, t, pan_allowed=None):
     rows = ''
     p = im.get('params', {}) or {}
     labels = PARAM_LABELS.get(t['code'], PARAM_LABELS[DEFAULT_LANG])
     for k in PARAM_FIELDS:
         v = p.get(k)
         if v:
-            rows += '<tr><td class="param-name">%s</td><td class="param-value">%s</td></tr>' % (e(labels.get(k, k)), e(v))
-    if not rows:
-        return ''
+            rows += '<tr><th scope="row" class="param-name">%s</th><td class="param-value">%s</td></tr>' % (e(labels.get(k, k)), e(v))
+    rows += render_link_rows(im.get('links', []), t, pan_allowed)
     return '<table class="param"><tbody>%s</tbody></table>' % rows
 
 
-def render_links(links, t, pan_allowed=None):
-    links = filter_links(links, pan_allowed)
-    if not links:
-        return '<div style="color:#999;font-size:13px;">%s</div>' % e(t['no_link'])
-    out = ''
-    for lk in links:
-        ptype = lk.get('type', '')
-        name, _ = pan(ptype, t['code'])
-        url = lk.get('url', '')
-        if not url:
+def render_link_rows(links, t, pan_allowed=None):
+    rows = []
+    for link in filter_links(links, pan_allowed):
+        url = (link.get('url') or '').strip()
+        if not url.lower().startswith(('https://', 'http://')):
             continue
-        pwd = lk.get('password', '')
-        url_item = (
-            '<div class="dl-item">'
-            '<div class="dl-label">%s</div>'
-            '<input class="dl-input" readonly value="%s">'
-            '<button class="dl-open" data-open="%s" data-pan="%s">%s</button>'
-            '</div>' % (e(name), e(url), e(url), e(ptype), e(t['open_link']))
-        )
-        pass_item = ''
-        if pwd:
-            pass_item = (
-                '<div class="dl-item pass">'
-                '<div class="dl-label">%s</div>'
-                '<input class="dl-input" readonly value="%s">'
-                '<button class="dl-copy" data-copy="%s">%s</button>'
-                '</div>' % (e(t['extract_code']), e(pwd), e(pwd), e(t['copy']))
+        ptype = link.get('type', '')
+        name, _ = pan(ptype, t['code'])
+        address = e(url)
+        password = link.get('password')
+        code = ''
+        if password:
+            code = (
+                f'<span class="dl-code">{e(t["extract_code"])} <code>{e(password)}</code>'
+                f'<button type="button" class="dl-copy" data-copy="{e(password)}">{e(t["copy"])}</button></span>'
             )
-        out += '<div class="dl-row">%s%s</div>' % (url_item, pass_item)
-    return out or '<div style="color:#999;font-size:13px;">%s</div>' % e(t['no_link'])
+        rows.append(
+            f'<tr><th scope="row" class="param-name">{e(name)}</th>'
+            '<td class="param-value"><div class="dl-row">'
+            f'<a class="dl-link" href="{address}" data-pan="{e(ptype)}" '
+            f'target="_blank" rel="nofollow noopener">{address}</a>'
+            f'<button type="button" class="dl-copy" data-copy="{address}">{e(t["copy_link"])}</button>'
+            f'{code}</div></td></tr>'
+        )
+    if not rows:
+        return '<tr><td class="dl-empty" colspan="2">%s</td></tr>' % e(t['no_link'])
+    return ''.join(rows)
 
 
 def render_card(im, t, pan_allowed=None):
@@ -365,9 +361,9 @@ def render_card(im, t, pan_allowed=None):
         '<div class="box">'
         '<div class="name"><h3>%s</h3><span class="toggle">%s</span></div>'
         '<div class="tag">%s</div>'
-        '<div class="detail">%s<div class="download">%s</div></div>'
+        '<div class="detail">%s</div>'
         '</div>' % (e(im.get('title', '')), e(t['toggle']), render_tags(im),
-                    render_params(im, t), render_links(im.get('links', []), t, pan_allowed))
+                    render_params(im, t, pan_allowed))
     )
 
 

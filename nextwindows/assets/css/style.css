@@ -407,74 +407,36 @@ a { color: inherit; text-decoration: none; }
 .detail.collapsed { display: none; }
 
 /* 参数表 */
-table.param { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 13px; }
-table.param td { padding: 7px 10px; border: 1px solid var(--line); vertical-align: top; }
-table.param .param-name { width: 92px; background: #f7f8fb; color: var(--text-soft); white-space: nowrap; }
+table.param { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 13px; }
+table.param th, table.param td { padding: 7px 10px; border: 1px solid var(--line); vertical-align: middle; }
+table.param .param-name { width: 92px; background: #f7f8fb; color: var(--text-soft); text-align: left; font-weight: 400; }
 table.param .param-value { word-break: break-all; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 12.5px; }
 
-/* 下载链接区 */
-.download { display: flex; flex-direction: column; gap: 10px; }
-.dl-row { display: flex; flex-wrap: wrap; gap: 10px; }
-.dl-item { flex: 1 1 320px; display: flex; align-items: stretch; min-width: 0; }
-.dl-item.pass { flex: 0 0 170px; }
-.dl-label {
-  flex: 0 0 96px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 12.5px;
-  background: #e8f0ff;
-  color: #1f5fbf;
-  border: 1px solid var(--line);
-  border-right: none;
-  border-radius: 6px 0 0 6px;
-  padding: 0 6px;
-  text-align: center;
-  line-height: 1.2;
-  font-weight: 600;
-}
-.dl-input {
-  flex: 1;
+/* 镜像参数表中的网盘地址 */
+.dl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.dl-link {
+  flex: 1 1 220px;
   min-width: 0;
-  border: 1px solid var(--line);
-  border-left: none;
-  padding: 8px 10px;
-  font-size: 13px;
-  background: #fbfcfe;
-  color: #333;
-  outline: none;
-  font-family: "SFMono-Regular", Consolas, monospace;
-  border-radius: 0 6px 6px 0;
+  overflow-wrap: anywhere;
+  color: var(--primary-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
-.dl-item.pass .dl-input { border-right: none; border-radius: 0; }
+.dl-link:hover { color: var(--primary); }
+.dl-code { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dl-empty { color: var(--text-soft); }
 .dl-copy {
   flex: 0 0 auto;
   border: none;
   background: #e8ebf0;
   color: var(--text);
-  padding: 0 16px;
+  padding: 5px 10px;
   font-size: 13px;
   cursor: pointer;
-  border-radius: 0 6px 6px 0;
+  border-radius: 5px;
   transition: .15s;
 }
 .dl-copy:hover { background: #d7dce3; }
-.dl-open {
-  flex: 0 0 auto;
-  margin-left: 12px;
-  border: none;
-  background: #e8ebf0;
-  color: var(--text);
-  display: inline-flex;
-  align-items: center;
-  text-decoration: none;
-  padding: 0 14px;
-  font-size: 13px;
-  cursor: pointer;
-  border-radius: 6px;
-  transition: .15s;
-}
-.dl-open:hover { background: #d7dce3; }
 
 /* 空状态 */
 .empty { text-align: center; padding: 80px 20px; color: var(--text-soft); }
@@ -599,5 +561,4 @@ table.param .param-value { word-break: break-all; font-family: "SFMono-Regular",
     align-items: stretch;
   }
   .site-search-btn { width: 100%; }
-  .dl-item, .dl-item.pass { flex: 1 1 100%; }
 }
